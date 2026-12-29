@@ -78,17 +78,13 @@ impl Hotkey {
 }
 
 #[cfg_attr(feature = "serde", derive(Serialize, Deserialize))]
-#[derive(Clone, Copy)]
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
 #[repr(C)]
 pub enum IconColor {
     White,
     Black,
-}
-
-impl Default for IconColor {
-    fn default() -> Self {
-        Self::Black
-    }
+    #[default]
+    Auto,
 }
 
 #[derive(EnumSetType)]
@@ -102,6 +98,7 @@ pub enum DaemonModule {
 
 #[derive(Default)]
 #[cfg_attr(feature = "serde", derive(Serialize, Deserialize))]
+#[cfg_attr(feature = "serde", serde(default))]
 pub struct IndicatorConfig {
     pub icon_color: IconColor,
 }

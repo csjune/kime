@@ -43,11 +43,14 @@ Set icon color for indicator
 
 ### Possible values
 
+* Auto — follow the system color scheme via `org.freedesktop.portal.Settings`
+  (`org.freedesktop.appearance` / `color-scheme`), using `White` for dark mode
+  and `Black` otherwise (also falls back to `Black` if the portal is unavailable)
 * Black
 * White
 
-| default |`Black`|
-|---------|-------|
+| default |`Auto`|
+|---------|------|
 
 # engine
 

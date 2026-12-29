@@ -4,7 +4,7 @@ daemon:
   - Wayland
   - Indicator
 indicator:
-  icon_color: Black
+  icon_color: Auto
 log:
   global_level: DEBUG
 engine:

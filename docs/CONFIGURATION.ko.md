@@ -43,11 +43,14 @@ indicator에서 사용할 아이콘의 색을 정합니다
 
 #### 가능한 값
 
+* Auto — `org.freedesktop.portal.Settings`(`org.freedesktop.appearance` /
+  `color-scheme`)로 시스템 색상 테마를 따라갑니다. 다크 모드에서는 `White`,
+  그 외(또는 포털을 사용할 수 없는 환경)에서는 `Black`을 사용합니다
 * Black
 * White
 
-| 기본값 |`Black`|
-|--------|-------|
+| 기본값 |`Auto`|
+|--------|------|
 
 # engine
 

@@ -1908,6 +1908,7 @@ name = "kime-indicator"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "futures-util",
  "kime-engine-core",
  "kime-run-dir",
  "kime-version",
@@ -1915,6 +1916,7 @@ dependencies = [
  "log",
  "pico-args",
  "tokio",
+ "zbus",
 ]
 
 [[package]]
